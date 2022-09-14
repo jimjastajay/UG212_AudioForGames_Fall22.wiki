@@ -26,7 +26,7 @@ Respond in writing:
 - How do you think the instruments and sound effects relate to the story? Is it complementing the story? Setting the scene? Following the emotional arc?
 - Are there moments where you think the instruments feel completely in sync with the storyteller? or completely detached?
 
-## Week 1
+## Week 1 ASSIGNMENTS
 
 #### WEEK 1 READING:
 
@@ -45,7 +45,7 @@ Things to consider when listening:
  * Do you hear more pitches, or more noises in this piece?  Are there any places that seem more pitchy or more noisey?
  * What kind of state of mind does this piece put you in? Does it remind you of any other games, film, or music you've heard?
 
-## Week 0
+## Week 0 ASSIGNMENTS
 
 For next week, bring in 3 sounds from a game project that you’ve worked on.
 
