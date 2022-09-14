@@ -1,6 +1,32 @@
-## Week 1
+## WEEK 2 ASSIGNMENTS
 
-## WEEK 1 ASSIGNMENTS
+**DUE THE FOLLOWING WEEK**.
+
+**Creating:** Make a 1-3 minute "Sound Story" In Reaper, and upload it [HERE](https://drive.google.com/drive/folders/1kz2zhfojMlSSXZpXP6OytiAo7q0oQa5q?usp=sharing).
+
+It might help to start with a setting that you want to convey, or some kind of scenario (like.. a LARP Battle in the Forest, or a High Speed Bicycle Chase), or you can just grab a bunch of different sounds and make an audio collage!  Try to Experiment with changes in Envelopes, Pitch, Panning, and Volume to tell your story.
+
+### Reading & Listening
+
+[John Cage - Lecture on Nothing](https://seansturm.files.wordpress.com/2012/09/john-cage-lecture-on-nothing.pdf)
+
+**Read the first 3 pages**
+
+Respond in writing:
+
+- Read a bit of the piece out loud, taking care to wait when there is space on the page
+- Pay attention to the sounds that you hear in pauses between the words.  What do you hear?
+- Is this more a piece of music?  Of poetry?  Of just sounds?
+
+**Listening:** [The Art Ensemble of Chicago - Illistrum](https://www.youtube.com/watch?v=xxjf54tsWEc)
+
+Respond in writing:
+
+- How many different instruments can you count in this piece? Where do they use more tonal sounds? More noisey ones?
+- How do you think the instruments and sound effects relate to the story? Is it complementing the story? Setting the scene? Following the emotional arc?
+- Are there moments where you think the instruments feel completely in sync with the storyteller? or completely detached?
+
+## Week 1
 
 #### WEEK 1 READING:
 
