@@ -5,7 +5,7 @@ SOPHIE - [Product](https://www.youtube.com/watch?v=VAaUra2NAvU)
 
 **Creating**
 
-Take one of the spell sounds or supermoves from [THIS FOLDER](https://drive.google.com/drive/folders/1LunTkgYxZ8-ofZPnyY4hejJTdoLiGKhW?usp=sharing) and create the audio from scratch. At least one layer of the sound should be synthesized - you can use whatever synthesizer you wish (See the [Wiki](https://github.com/jimjastajay/UG212_AudioForGames_Fall22/wiki/1)-%F0%9F%94%8A%F0%9F%94%8A-Audio-Plugin-and-SFX-Resources-%F0%9F%94%8A%F0%9F%94%8A) for some free resources).
+Take one of the spell sounds or supermoves from [THIS FOLDER](https://drive.google.com/drive/folders/1LunTkgYxZ8-ofZPnyY4hejJTdoLiGKhW?usp=sharing) and create the audio from scratch. At least one layer of the sound should be synthesized - you can use whatever synthesizer you wish See the Wiki for some free resources).
 
 Note: Focus on the *Supermoves*
 Most synthesis will happen on those. 
