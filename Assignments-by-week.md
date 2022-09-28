@@ -1,3 +1,19 @@
+## WEEK 4 ASSIGNMENT
+
+Take a new clip of an action/spell/gameplay effect from [THIS FOLDER](https://drive.google.com/drive/folders/1LunTkgYxZ8-ofZPnyY4hejJTdoLiGKhW?usp=sharing). Try one that you didn’t use last week.
+
+This time, every layer of your sound needs to be recorded from scratch!
+
+You can use any effects you want. I highly recommend experimenting with pitch shifting, effects plugins, and automation envelopes.
+
+Things to keep in mind:
+
+ - It's going to be difficult to record in a "dry" environment, but do your best to minimize outside noise.
+ - Record 5 seconds of "silence" before you start your sound effect - you can use this to remove background noise.
+ - Get creative!  you're not going to be able to make a realistic explosion sound, but get some inspiration from [Marshall McGee on how you can use objects around you, and the microphone on an iPhone mic](https://www.youtube.com/watch?v=-_TGR2ux0nE)
+
+As last week, render it out as a video. Upload it [HERE](https://drive.google.com/drive/folders/1fbQTgvnZGIG3FjlkEcim00EJ33fio6C9?usp=sharing)
+
 ## WEEK 3 ASSIGNMENT 
 
 **Listening**
