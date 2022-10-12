@@ -29,10 +29,10 @@ Things to avoid:
 * Clicks/Pops in your loops
 
 Aim for
-* clarity of actions (can I tell what's going on based on sound?)
-* consistency (does the sound seem to match with the visuals and animations?)
+* Clarity of actions (can I tell what's going on based on sound?)
+* Consistency (does the sound seem to match with the visuals and animations?)
 and, most importantly,
-* a sense of style/aesthetics (are the sounds augmenting the game in a way that gives it life and character?).
+* A sense of style/aesthetics (are the sounds augmenting the game in a way that gives it life and character?).
 
 ## WEEK 5 ASSIGNMENT
 
