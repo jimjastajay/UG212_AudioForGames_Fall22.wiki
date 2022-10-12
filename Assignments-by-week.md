@@ -1,3 +1,39 @@
+## WEEK 6 ASSIGNMENT
+
+Part A: You will be given a feature-complete 2D game that’s completely silent.  It’s up to you to provide audio for each of the actions in the game, as well as environmental ambience (you may also create music for the game, but this is not required).  You may alter the code as you wish if it helps you achieve your vision for the game audio, but no scripting is required for this assignment.
+
+
+Build to Mac **and** Windows. The .zip folder file name should be: **{YOUR NAME}-BLOCKDOG**.
+Upload [HERE](https://drive.google.com/drive/folders/10hP6CGboM-goaIYz-UpQSMIcQztiZ7yI?usp=sharing).
+
+
+Gabe Cuzzillo's game "Block Dog" is silent.  Clone this repo, open BlockDog in Unity Hub, and give it sound!
+
+If you need a Unity refresher, are new to the program, or just need a written refence on what to do, you can find a write up [HERE](https://docs.google.com/document/d/1Iy4nT3MbeoLoDfEP5K5wEiEsUHY7wQRriO0M3FbfPro/edit?usp=sharing)
+
+You should be working in the Scene called "Block Dog", on the Prefab called "AudioDirector."  Your work begins at the header **Start Editing Stuff Here**. The minimum is to create **12** assets for the game.  2 of these are loops - the Danger Loop and the Background Music (which could also be background ambience, if you prefer)
+
+You can use:
+* Whatever you find on the internet, or in the Audio for Digital Games Library.
+* Anything using synthesis, if you wish.
+* Any effects, including vst plugins that you find on the internet.  For example, [this](https://glitchmachines.com/products/fracture/) is a free one that was used a lot on the game Prey, and can mangle sounds into something completely different!
+* Anything you record.
+
+You are free to make any code modifications, as long as they only affect the audio
+
+Things to avoid:
+* Any Un-modified samples. You need to modify the sounds from freesound or the library in some way (changing pitch, layering, stretching, adding effects, etc).
+* Repeating sounds for different actions (for example, using the same sound for "jump" as for "throw").  Try to re-use *portions* of a sound in other sounds.  
+* Sounds that start "late" - your sounds should have little to no silence (0.01 seconds max) at the beginning.
+* Sounds that end "early" - your sounds should always fade to silence.  
+* Clicks/Pops in your loops
+
+Aim for
+* clarity of actions (can I tell what's going on based on sound?)
+* consistency (does the sound seem to match with the visuals and animations?)
+and, most importantly,
+* a sense of style/aesthetics (are the sounds augmenting the game in a way that gives it life and character?).
+
 ## WEEK 5 ASSIGNMENT
 
 **Listening**
