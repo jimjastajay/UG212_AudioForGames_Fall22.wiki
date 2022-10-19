@@ -1,6 +1,6 @@
 ## WEEK 7 ASSIGNMENT
 
-## 2D reskin part 2
+### 2D reskin part 2
 
 Due Wednesday October 26th
 
@@ -14,7 +14,7 @@ When you're done, please [UPLOAD YOUR BUILDS HERE](https://drive.google.com/driv
 
 ## WEEK 6 ASSIGNMENT
 
-2D reskin part 1
+### 2D reskin part 1
 
 Part A: You will be given a feature-complete 2D game that’s completely silent.  It’s up to you to provide audio for each of the actions in the game, as well as environmental ambience (you may also create music for the game, but this is not required).  You may alter the code as you wish if it helps you achieve your vision for the game audio, but no scripting is required for this assignment.
 
