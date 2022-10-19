@@ -1,4 +1,20 @@
+## WEEK 7 ASSIGNMENT
+
+## 2D reskin part 2
+
+Due Wednesday October 26th
+
+Your creative director applauds your efforts, but wants to go in a different direction for the audio design.  
+
+You've been assigned a unique audio limitation for this assignment. Those can be found [HERE](https://drive.google.com/file/d/139LwkgutjTV2MdC-uH-fLbA8EO0y5XnL/view?usp=sharing)
+
+Unless otherwise specified, you can do whatever you want with your samples or recordings, but you cannot use audio from anywhere else!
+
+When you're done, please [UPLOAD YOUR BUILDS HERE](https://drive.google.com/drive/folders/1zHsE_kOxugqTz6xH_KfNEPb0nu3J5Ozb?usp=sharing)
+
 ## WEEK 6 ASSIGNMENT
+
+2D reskin part 1
 
 Part A: You will be given a feature-complete 2D game that’s completely silent.  It’s up to you to provide audio for each of the actions in the game, as well as environmental ambience (you may also create music for the game, but this is not required).  You may alter the code as you wish if it helps you achieve your vision for the game audio, but no scripting is required for this assignment.
 
