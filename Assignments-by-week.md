@@ -10,14 +10,14 @@ You can use whatever assets you which (synthesized, recorded, or taken from a sa
 * Ambience is hard to get right! We'll go over a few tools, but take some time to position emitters, find sound effects, and experiment with things like the scatterer instrument in order to make a compelling spatial environment
 * Feel free to lean into a more abstract sound design, but think about characters! What can you do to make a unique player character and pet sounds?
 
-As with Project 1, aim for
+As with the previous assignments, aim for
 
 * clarity of actions (can I tell what's going on based on sound?)
 * consistency (do the sounds work well with other sounds, and match the visuals and animations?)
 and, most importantly,
 * a sense of style/aesthetics (are the sounds augmenting the game in a way that gives it life and character?).
 
-When finished, create your builds and upload them [HERE](https://drive.google.com/drive/folders/1TxmH1LQD4V72g0T8fiVd7EkclnK0nYnC?usp=sharing)
+When finished, create your builds and upload them [HERE](https://drive.google.com/drive/folders/1TxmH1LQD4V72g0T8fiVd7EkclnK0nYnC?usp=sharing).
 
 ## WEEK 7 ASSIGNMENT
 
