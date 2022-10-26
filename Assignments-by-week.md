@@ -15,7 +15,7 @@ As with Project 1, aim for
 and, most importantly,
 * a sense of style/aesthetics (are the sounds augmenting the game in a way that gives it life and character?).
 
-When finished, create your builds and upload them [HERE](https://drive.google.com/drive/folders/1mO4kScKYbpVabxpj6OsGqr-OAVpokZSv?usp=sharing)
+When finished, create your builds and upload them [HERE]()
 
 ## WEEK 7 ASSIGNMENT
 
