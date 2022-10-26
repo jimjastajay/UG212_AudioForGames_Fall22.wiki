@@ -1,6 +1,8 @@
 ## WEEK 8 ASSIGNMENT
 
-Just like the 2D game reskin, you need to make the audio for this game from the ground up. You shouldn't need to do any scripting in Unity for this assignment, and nearly all of your changes will be in the FMOD Project. However, you are welcome to make code modifications that affect sound if you wish.
+Just like the 2D game reskin, you need to make the audio for this game from the ground up. You can get the game (here)[https://drive.google.com/drive/folders/1TxmH1LQD4V72g0T8fiVd7EkclnK0nYnC?usp=sharing]
+
+You shouldn't need to do any scripting in Unity for this assignment, and nearly all of your changes will be in the FMOD Project. However, you are welcome to make code modifications that affect sound if you wish.
 
 You can use whatever assets you which (synthesized, recorded, or taken from a sample library) but I would keep a few things in mind:
 
