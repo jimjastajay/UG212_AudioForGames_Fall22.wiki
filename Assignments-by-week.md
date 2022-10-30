@@ -19,6 +19,21 @@ and, most importantly,
 
 When finished, create your builds and upload them [HERE](https://drive.google.com/drive/folders/1TxmH1LQD4V72g0T8fiVd7EkclnK0nYnC?usp=sharing).
 
+WASD to move.
+Space to jump.
+Hold shift to become strong.
+Mouse movement moves right arm.
+Left click to pick up and release objects (you can throw!)
+Hold right click and move mouse to adjust camera.
+
+Notes of audio to update can be found in the files notes.md
+
+Notes
+
+- To play on your own, there's a 'host' button at the bottom of the screen. 
+- Open the class SpawnPet.cs and comment out CmdSpawn in Start(). (This is one thing that's changed and not working after an updated)
+- If it freezes right after hitting Play in Unity, unpause it. Or you can turn off Error Pause in the console (Second thing I'm trying to figure out what changed)
+
 ## WEEK 7 ASSIGNMENT
 
 ### 2D reskin part 2
