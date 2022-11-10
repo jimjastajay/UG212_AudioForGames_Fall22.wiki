@@ -16,10 +16,10 @@ We're starting work on the final for the class. For next week, I would like for 
 (OPTIONAL) If you began working on it, showcase some of the work you have done. 
 
 Examples of audio only games: 
-[Deep Sea by Robin Arnott](https://vimeo.com/17299509) (a No Quarter comission!)
-[Papa Sangre](https://www.youtube.com/watch?v=jxXwotksBdM)
-[Nightjar](https://www.youtube.com/watch?v=zeBFCQ-aBds)
-[Blind Drive](https://store.steampowered.com/app/1300600/Blind_Drive/)
+- [Deep Sea by Robin Arnott](https://vimeo.com/17299509) (a No Quarter comission!)
+- [Papa Sangre](https://www.youtube.com/watch?v=jxXwotksBdM)
+- [Nightjar](https://www.youtube.com/watch?v=zeBFCQ-aBds)
+- [Blind Drive](https://store.steampowered.com/app/1300600/Blind_Drive/)
 
 
 ## WEEK 8 ASSIGNMENT
