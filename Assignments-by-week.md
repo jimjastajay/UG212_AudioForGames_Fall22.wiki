@@ -1,3 +1,22 @@
+## WEEK 10 ASSIGNMENT
+
+### Favorite Song
+
+Bring in your favorite song (Link to video, Spotify, or actual sound file)
+
+### Final Assignment
+
+We're starting work on the final for the class. For next week, I would like for you to create a short slideshow detailing what you plan to do for your final. Please include:
+
+- The game's primary mechanic
+- The atmosphere(s) you are looking to capture
+- The feelings you're trying to convey and/or have the player feel
+- Whether you're using middleware (FMOD) or not
+
+(OPTIONAL) If you began working on it, showcase some of the work you have done. 
+
+
+
 ## WEEK 8 ASSIGNMENT
 
 Just like the 2D game reskin, you need to make the audio for this game from the ground up. You can get the game [here](https://drive.google.com/drive/folders/1TxmH1LQD4V72g0T8fiVd7EkclnK0nYnC?usp=sharing).
