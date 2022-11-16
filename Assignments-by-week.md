@@ -1,3 +1,9 @@
+## WEEK 11 ASSIGNMENT
+
+Create a musical loops around 20-30 seconds to accompany the box art of your choosing from [This Folder]https://drive.google.com/drive/folders/18Dg01RXnMpTBQSIqs1-Ksu_HQIbqKrIz?usp=share_link). Think about contrasting gameplay segments (grass zone vs underwater zone, or stealth vs combat, or gameplay vs menu screen).
+
+Submit your loop [HERE](https://drive.google.com/drive/folders/104-0FzEAFagTDQYIxMdlOg8O0Qb1eGgY?usp=share_link). IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION. We're going to do that part in class.
+
 ## WEEK 10 ASSIGNMENT
 
 ### Favorite Song
