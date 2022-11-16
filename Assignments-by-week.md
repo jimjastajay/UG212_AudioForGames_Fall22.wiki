@@ -20,7 +20,8 @@ We're starting work on the final for the class. For next week, I would like for 
 - [Papa Sangre](https://www.youtube.com/watch?v=jxXwotksBdM)
 - [Nightjar](https://www.youtube.com/watch?v=zeBFCQ-aBds)
 - [Blind Drive](https://store.steampowered.com/app/1300600/Blind_Drive/)
-
+- [AudioGames.net](https://audiogames.net/list-games/)
+- [Audio Game Jam](https://itch.io/jam/agjam)
 
 ## WEEK 8 ASSIGNMENT
 
