@@ -1,6 +1,6 @@
 ## WEEK 11 ASSIGNMENT
 
-Create a musical loops around 20-30 seconds to accompany the box art of your choosing from [This Folder](https://drive.google.com/drive/folders/18Dg01RXnMpTBQSIqs1-Ksu_HQIbqKrIz?usp=share_link).
+Create a musical loops around 20-30 seconds to accompany the box art of your choosing from [this folder](https://drive.google.com/drive/folders/18Dg01RXnMpTBQSIqs1-Ksu_HQIbqKrIz?usp=share_link).
 
 Submit your loop [HERE](https://drive.google.com/drive/folders/104-0FzEAFagTDQYIxMdlOg8O0Qb1eGgY?usp=share_link). IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION. We're going to do that part in class.
 
