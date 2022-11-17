@@ -11,7 +11,7 @@ Focus on having:
  - A harmony
  - A rhythm
 
-For the final, submit your slides for presentation [here](https://drive.google.com/drive/folders/1QYFavJhG1Fh_zrux0KP5wMPCkUUvnNuS?usp=share_link) 
+For the final, submit your slides for presentation [here](https://drive.google.com/drive/folders/1QYFavJhG1Fh_zrux0KP5wMPCkUUvnNuS?usp=share_link). 
 
 ## WEEK 10 ASSIGNMENT
 
