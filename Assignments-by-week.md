@@ -4,6 +4,15 @@ Create a musical loops around 20-30 seconds to accompany the box art of your cho
 
 Submit your loop [HERE](https://drive.google.com/drive/folders/104-0FzEAFagTDQYIxMdlOg8O0Qb1eGgY?usp=share_link). IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION. We're going to do that part in class.
 
+For the music loop, you can construct a loop by putting together individual chunks. You can find loop resources [here](https://drive.google.com/drive/u/1/folders/0B5Hp6XEIB3GiSURuMVhSNFgxT0U?resourcekey=0-RYfZdF69zz12Q3RQkp_Uzw). You can also compose your own music if you want!
+
+Focus on having:
+ - A strong melody
+ - A harmony
+ - A rhythm
+
+For the final, submit your slides for presentation [here](https://drive.google.com/drive/folders/1QYFavJhG1Fh_zrux0KP5wMPCkUUvnNuS?usp=share_link) 
+
 ## WEEK 10 ASSIGNMENT
 
 ### Favorite Song
